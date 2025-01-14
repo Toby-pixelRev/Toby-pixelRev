@@ -11,7 +11,7 @@ enrolled in the Integrated Mathematics & Computer Science double-major program!
 **Completed Projects**
 - For an extensive list of the projects I have completed over the years, please click here!
 
-| Hello | Hello | Hello |
+| Hello Friends | Hello Comrades | Hello Brethen |
 |-------|-------|-------| 
 | boop | scoop | boopity |
 <!--
