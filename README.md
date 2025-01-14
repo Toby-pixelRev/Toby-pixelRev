@@ -12,6 +12,7 @@ enrolled in the Integrated Mathematics & Computer Science double-major program!
 - For an extensive list of the projects I have completed over the years, please click here!
 
 | Hello | Hello | Hello |
+|-------|-------|-------| 
 | boop | scoop | boopity |
 <!--
 **Toby-pixelRev/Toby-pixelRev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
