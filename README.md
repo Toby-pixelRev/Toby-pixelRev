@@ -1,6 +1,6 @@
 ## ***Welcome To My Magical Realm! It's nice to finally meet you!*** 👋
 
-Nice to meet you! My name is Tobenna Nnaobi! I am currently a 3rd-year student attending Ontario Tech University, enrolled in the Integrated Mathematics & Computer Science double-major program!
+Nice to meet you! My name is Tobenna Nnaobi! I am currently a 3rd-year student attending Ontario Tech University, enrolled in the Integrated Mathematics & Computer Science double-major program! I'm also a magical developer specializing in the magical arts of front-end development for websites! I humbly invite and welcome you to magical realm where you can learn more about what I do, what projects I have done so far, and any interesting facts about myself! What are you waiting for? Our magical programming adventures awaits!!!
 
 **Fun Facts About Myself!**
 - Programming for 6 years since the age of 15!
@@ -22,11 +22,13 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a 3rd-year student a
 
 
 ## **Completed Projects**
-- This is an extensive list of the personal and academic projects I have completed over the years! Feel free check them out!!!
+- This scroll of ancient magic contains, records, and creates an extensive list of all the personal and academic projects I have completed and worked on over the years! Feel free check them out in you're interested!!! More projects will be added in this
 
 ### ***Personal Projects***
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Contributor(s)*** | ***GitHub Respository Link*** |
 |-------|-------|-------|-------|-------| 
+| *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
+| *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
