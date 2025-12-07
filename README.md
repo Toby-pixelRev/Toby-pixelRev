@@ -1,13 +1,13 @@
-## 🧚***Welcome To My Magical Realm! It's nice to finally meet you!*** 🧚
+# 🧚***Welcome To My Magical Realm! It's nice to finally meet you!*** 🧚
 
 Nice to meet you! My name is Tobenna Nnaobi! I am currently a 3rd-year student attending Ontario Tech University, enrolled in the Integrated Mathematics & Computer Science double-major program! I'm also a magical developer specializing in the magical arts of front-end development for websites! I humbly invite and welcome you to magical realm where you can learn more about what I do, what projects I have done so far, and any interesting facts about myself! What are you waiting for? Our magical programming adventures awaits!!!
 
-**Fun Facts About Myself!**
+## 🧙🏾 ***Fun Facts About Myself!*** 🧙🏾
 - Programming for 6 years since the age of 15!
 - Has an extensive visual arts background and has been drawing since childhood!
 - Currently 
 
-## ***My Current In-Game Coding Skill Stats***
+## 🧙🏾***My Current In-Game Coding Skill Stats***🧙🏾
 | ***Programming/Markup Language*** | ***Current Skill Level Status*** |
 |-------|-------|
 | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | ***Intermediate*** |
@@ -21,10 +21,10 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a 3rd-year student a
 
 
 
-## **Completed Projects**
+## 🧙🏾***Completed Projects***🧙🏾
 - This scroll of ancient magic contains, records, and creates an extensive list of all the personal and academic projects I have completed and worked on over the years! Feel free check them out in you're interested!!! More projects will be added in this
 
-### ***Personal Projects***
+### 🦉 ***Personal Projects*** 🦉
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Contributor(s)*** | ***GitHub Respository Link*** |
 |-------|-------|-------|-------|-------| 
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
@@ -34,7 +34,7 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a 3rd-year student a
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 
-### ***Academic Projects (Post-Secondary)***
+### 🦉 ***Academic Projects (Post-Secondary)*** 🦉
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Contributor(s)*** | ***GitHub Respository Link*** |
 |-------|-------|-------|-------|-------| 
 | ***IMCS3010U Project: Textual/Binary Classification of Math Vs. Non-Math Textual Content*** | ***This project was developed as a chosen topical project for the IMCS3010U: Integrated Project Course I during the 2025 Fall Semester at Ontario Tech University. Its main purpose is to determine whether a computer is able to differentiate between math and non-math textual content containing shared terms.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python***<br><br> <img width="160" height="551" alt="TeX_logo" src="https://github.com/user-attachments/assets/a7d3baef-b1b2-42fc-b224-dc923930d001"/><br>***TeX*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [**Redirect & View To This Project**](https://github.com/Toby-pixelRev/IMCS3010UProject_TextBinary_Classification_Math_Vs_NonMath "IMCS3010U Project Link") |
