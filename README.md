@@ -1,4 +1,4 @@
-## ***Welcome To My Magical Realm! It's nice to finally meet you!*** 👋
+## 🧚***Welcome To My Magical Realm! It's nice to finally meet you!*** 🧚
 
 Nice to meet you! My name is Tobenna Nnaobi! I am currently a 3rd-year student attending Ontario Tech University, enrolled in the Integrated Mathematics & Computer Science double-major program! I'm also a magical developer specializing in the magical arts of front-end development for websites! I humbly invite and welcome you to magical realm where you can learn more about what I do, what projects I have done so far, and any interesting facts about myself! What are you waiting for? Our magical programming adventures awaits!!!
 
