@@ -4,7 +4,7 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a 3rd-year student a
 
 ## 🧙🏾 ***Fun Facts About Myself!*** 🧙🏾
 - Programming for 6 years since the age of 15!
-- Has an extensive visual arts background and has been drawing since childhood!
+- Has an extensive visual arts background and has been drawing since childhood! I started drawing traditionally
 - Currently 
 
 ## 🧙🏾***My Current In-Game Coding Skill Stats***🧙🏾
