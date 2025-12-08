@@ -3,10 +3,12 @@
 Nice to meet you! My name is Tobenna Nnaobi! I am currently a 3rd-year student attending Ontario Tech University, enrolled in the Integrated Mathematics & Computer Science double-major program! I'm also a magical developer specializing in the magical arts of front-end development for websites! I humbly invite and welcome you to magical realm where you can learn more about what I do, what projects I have done so far, and any interesting facts about myself! What are you waiting for? Our magical programming adventures awaits!!!
 
 ## 🧙🏾 ***Fun Facts About Myself!*** 🧙🏾
-- Programming for 6 years since the age of 15!
-- Has an extensive visual arts background and has been drawing since childhood! I started drawing traditionally
-- Currently 
-
+- I have been programming since I was 15 years old! I was taught in highschool with the first languages I learned being **C#*** and **Python**, and I have loved programming every since!
+- I have an extensive visual arts background and has been drawing since childhood!
+- I started drawing traditionally since I could hold a pencil and I started doing digital artwork since I was 15.
+- I love, Love, ***LOVE*** stuffed animals! Bears and froggies are my favourite!!!
+- My favourite music genres varies a lot, but some of my favourites include **Melodic Bass**, **Electronic Rock (aka Rocktronic)**, **RNB**, and **Jazz**!
+  
 ## 🧙🏾***My Current In-Game Coding Skill Stats***🧙🏾
 | ***Programming/Markup Language*** | ***Current Skill Level Status*** |
 |-------|-------|
