@@ -25,7 +25,7 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a 3rd-year student a
 
 
 ## 🧙🏾***Completed Projects***🧙🏾
-- This scroll of ancient magic contains, records, and creates an extensive list of all the personal and academic projects I have completed and worked on over the years! Feel free check them out in you're interested!!! More projects will be added in this
+- This scroll of ancient magic contains, records, and creates an extensive list of all the personal and academic projects I have completed and worked on over the years! Feel free check them out in you're interested!!! More projects will be added in this ancient in the future!
 
 ### 🦉 ***Personal Projects*** 🦉
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Contributor(s)*** | ***GitHub Respository Link*** |
