@@ -6,7 +6,7 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a 3rd-year student a
 - [Link Text](#fun-facts-about-myself!)
 - [Link Text](#my-current-in-game-coding-skill-stats)
 - [Link Text](#completed-projects)
-- [Link Text](#academic-&-research-projects-post-secondary)
+- [Link Text](#academic-research-projects-post-secondary)
 
 ## 🧙🏾 ***Fun Facts About Myself!*** 🧙🏾
 - I have been programming since I was 15 years old! I was taught in highschool with the first languages I learned being **C#** and **Python**, and I have loved programming every since!
