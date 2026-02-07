@@ -4,7 +4,7 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a 3rd-year student a
 
 
 ## 🧙🏾 ***Fun Facts About Myself!*** 🧙🏾
-- I have been programming since I was 15 years old! I was taught in highschool with the first languages I learned being **C#*** and **Python**, and I have loved programming every since!
+- I have been programming since I was 15 years old! I was taught in highschool with the first languages I learned being **C#** and **Python**, and I have loved programming every since!
 - I have an extensive visual arts background and has been drawing since childhood!
 - I started drawing traditionally since I could hold a pencil and I started doing digital artwork since I was 15.
 - I love, Love, ***LOVE*** stuffed animals! Bears and froggies are my favourite!!!
