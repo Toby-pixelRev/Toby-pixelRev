@@ -62,6 +62,7 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a student attending 
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
+| *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 
 
 ### 🦉 ***Academic Projects (High School)*** 🦉
