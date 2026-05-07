@@ -1,8 +1,8 @@
-# 🦉***Welcome To My Coding Realm! It's nice to finally meet you!*** 🦉
+# ***Welcome To My Coding Realm!***
 
 Nice to meet you! My name is Tobenna Nnaobi! I am currently a student attending Ontario Tech University, enrolled in the Integrated Mathematics & Computer Science double-major program! I'm also a developer in-training and while I mainly specialize in front-end development for websites, I am always willing to trying out new concepts and skills and further sharpen my skills as a developer! I humbly invite and welcome you to this coding realm where you can learn more about what I do, what projects I have done so far, and any interesting facts about myself! What are you waiting for? Our magical programming adventures awaits!
 
-## 🧙🏾***Table of Contents***🧙🏾
+## ***Table of Contents***
 - [***Fun Facts About Myself!***](#-fun-facts-about-myself-)
 - [***My Current In-Game Coding Skill Stats***](#my-current-in-game-coding-skill-stats)
 - [***Completed Projects***](#completed-projects)
@@ -11,14 +11,14 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a student attending 
   - [***Academic Projects (High School)***](#-academic-projects-high-school-)
 - [***Let's Connect!***](#-lets-connect-)
 
-## 🧙🏾 ***Fun Facts About Myself!*** 🧙🏾
+## ***Fun Facts About Myself!***
 - I have been programming since I was 15 years old! I was taught in highschool with the first languages I learned being **C#** and **Python**, and I have loved programming every since!
 - I have an extensive visual arts background and has been drawing since childhood!
 - I started drawing traditionally since I could hold a pencil and I started doing digital artwork since I was 15.
 - I love, Love, ***LOVE*** stuffed animals! Bears and froggies are my favourite!!!
 - My favourite music genres varies a lot, but some of my favourites include **Melodic Bass**, **Electronic Rock (aka Rocktronic)**, **RNB**, and **Jazz**!
   
-## 🧙🏾***My Current In-Game Coding Skill Stats***🧙🏾
+## ***My Current In-Game Coding Skill Stats***
 | ***Programming/Markup Language*** | ***Current Skill Level Status*** |
 |-------|-------|
 | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | ***Intermediate*** |
@@ -32,10 +32,10 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a student attending 
 
 
 
-## 🧙🏾***Completed Projects***🧙🏾
+## ***Completed Projects***
 - This scroll of ancient magic contains, records, and creates an extensive list of all the personal and academic projects I have completed and worked on over the years! Feel free check them out in you're interested!!! More projects will be added in this list in the future!
 
-### 🦉 ***Personal Projects*** 🦉
+### ***Personal Projects***
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***GitHub Respository Link*** |
 |-------|-------|-------|-------|-------| 
 | ***Music Recommendation System*** | ***This personal project involves the creation of a prototype version of a music recommendation system. This system will examine the features of songs (e.g. BPM, Danceability, Acousticness, Liveliness, Instrumentalness, etc.) across various genres of music and recommend similar songs based on these attributes.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | *TBA* |
@@ -49,7 +49,7 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a student attending 
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 
-### 🦉 ***Academic & Research Projects (Post-Secondary)*** 🦉
+### ***Academic & Research Projects (Post-Secondary)***
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***GitHub Respository Link*** |
 |-------|-------|-------|-------|-------|
 | ***Integrated Mathematics & Computer Science Thesis Project: TBA*** | *TBA* | *TBA* | *TBA* | *TBA* |
@@ -64,11 +64,11 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a student attending 
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 
-### 🦉 ***Academic Projects (High School)*** 🦉
+### ***Academic Projects (High School)***
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***GitHub Respository Link*** |
 |-------|-------|-------|-------|-------| 
 | ***Academic High School Projects (February 2020 - June 2020)*** | ***This project contains a detailed collection of every programming project I created in during my Grade 10 high school education, with a detailed list of each project.*** | <img width="250" height="250" alt="gmlogo8" src="https://github.com/user-attachments/assets/ce8a9b0e-c459-4755-86c4-86a5f773a114" /><br>***GameMaker Language (GML)*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [**Redirect To & View The Projects**](https://github.com/Toby-pixelRev/High_School_Projects_Grade_10) |
 | ***Academic High School Projects (February 2021 - April 2021)*** | ***This project contains a detailed collection of every programming project I created in during my Grade 11 high school education, with a detailed list of each project.*** | <img width="100" height="100" alt="C_Sharp_Logo_2023" src="https://github.com/user-attachments/assets/73f28337-e0dc-4379-9376-d8f0e78f0384"/><br>***C#*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [**Redirect To & View The Projects**](https://github.com/Toby-pixelRev/High_School_Projects_Grade_11) |
 | ***Academic High School Projects (September 2021 - November 2021)*** | ***This project contains a detailed collection of every programming project I created in during my Grade 12 high school education, with a detailed list of each project.*** | <img width="100" height="100" alt="C_Sharp_Logo_2023" src="https://github.com/user-attachments/assets/73f28337-e0dc-4379-9376-d8f0e78f0384"/><br>***C#*** <br><br> <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [**Redirect To & View The Projects**](https://github.com/Toby-pixelRev/High_School_Projects_Grade_12) |
 
-## 🧙🏾 ***Let's Connect!*** 🧙🏾
+## ***Let's Connect!***
