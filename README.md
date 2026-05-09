@@ -3,13 +3,13 @@
 Nice to meet you! My name is Tobenna Nnaobi! I am currently a student attending Ontario Tech University, enrolled in the Integrated Mathematics & Computer Science double-major program! I'm also a developer in-training and while I mainly specialize in front-end development for websites, I am always willing to trying out new concepts and skills and further sharpen my skills as a developer! I humbly invite and welcome you to this coding realm where you can learn more about what I do, what projects I have done so far, and any interesting facts about myself! What are you waiting for? Our magical programming adventures awaits!
 
 ## ***Table of Contents***
-- [***Fun Facts About Myself!***](#-fun-facts-about-myself-)
+- [***Fun Facts About Myself!***](#fun-facts-about-myself)
 - [***My Current In-Game Coding Skill Stats***](#my-current-in-game-coding-skill-stats)
 - [***Completed Projects***](#completed-projects)
-  - [***Personal Projects***](#-personal-projects-)
-  - [***Academic & Research Projects (Post-Secondary)***](#-academic--research-projects-post-secondary-)
-  - [***Academic Projects (High School)***](#-academic-projects-high-school-)
-- [***Let's Connect!***](#-lets-connect-)
+  - [***Personal Projects***](#personal-projects)
+  - [***Academic & Research Projects (Post-Secondary)***](#academic--research-projects-post-secondary)
+  - [***Academic Projects (High School)***](#academic-projects-high-school)
+- [***Let's Connect!***](#lets-connect)
 
 ## ***Fun Facts About Myself!***
 - I have been programming since I was 15 years old! I was taught in highschool with the first languages I learned being **C#** and **Python**, and I have loved programming every since!
