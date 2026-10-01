@@ -87,6 +87,10 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a student attending 
 | ***ICS4U1-01: Vowel Counter*** | *TBA* | <img width="100" height="100" alt="C_Sharp_Logo_2023" src="https://github.com/user-attachments/assets/73f28337-e0dc-4379-9376-d8f0e78f0384"/><br>***C#*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | *TBA* |
 
 
+
 ## ***Let's Connect!***
-- ***GitHub***: [**Toby-pixelRev**](https://github.com/Toby-pixelRev/)
-- ***Email***: [**tobennannaobi@gmail.com**](mailto:tobennannaobi@gmail.com)
+[<img width="244" height="81" alt="GitHub_Lockup_White_Clearspace" src="https://github.com/user-attachments/assets/428e9715-2de8-4f51-a446-02bdc940f843"/>](https://github.com/Toby-pixelRev/)
+<br>
+[<img width="100" height="79" alt="Gmail_idrA5FDGTH_1" src="https://github.com/user-attachments/assets/217b5eea-14eb-4c5e-95d0-8cc68dd28df9"/>](mailto:tobennannaobi@gmail.com)
+
+
