@@ -90,6 +90,7 @@ Nice to meet you! My name is Tobenna Nnaobi! I am currently a student attending 
 
 ## ***Let's Connect!***
 - [<img width="244" height="81" alt="GitHub_Lockup_White_Clearspace" src="https://github.com/user-attachments/assets/428e9715-2de8-4f51-a446-02bdc940f843"/>](https://github.com/Toby-pixelRev/)
+- [<img width="80" height="67" alt="LI-In-Bug" src="https://github.com/user-attachments/assets/d38fc75d-c593-466f-99d5-53ed2f68e09c"/>](https://www.linkedin.com/in/tobenna-nnaobi/)
 - [<img width="100" height="79" alt="Gmail_idrA5FDGTH_1" src="https://github.com/user-attachments/assets/217b5eea-14eb-4c5e-95d0-8cc68dd28df9"/>](mailto:tobennannaobi@gmail.com)
 
 
