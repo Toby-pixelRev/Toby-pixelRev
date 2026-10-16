@@ -3,27 +3,32 @@
 </h1>
 
 <p align="center">
-  Nice to meet you! My name is Tobenna Nnaobi! I'm a developer in-training currently enrolled as a student in the Integrated Mathematics & Computer Science double-major program at Ontario Tech University. With a background in Visual Arts, I enjoy viewing software development through an artistic lens, combining technical skills with creativity to discover innovative solutions to complex challenges. I also have a strong interest in front-end development and Natural Language Processing, and I am always looking for opportunities to further my skills and grow as a developer. I humbly invite and welcome you to this coding realm where you can learn more about what I do, what projects I have done so far, and any interesting facts about myself! What are you waiting for? Our magical programming adventures awaits!
+  Hello fellow adventurer! My name is Tobenna Nnaobi. I'm a developer in-training currently enrolled as a student in the Integrated Mathematics & Computer Science double-major program at Ontario Tech University. With a background in Visual Arts, I enjoy viewing software development through an artistic lens, combining technical skills with creativity to discover innovative solutions to complex challenges. I also have a strong interest in front-end development and Natural Language Processing, and I am always looking for opportunities to further my skills and grow as a developer. I humbly invite you to explore this programming realm, where you can learn more about my projects, experiences, and interests as I continue my journey through the world of software development!
 </p>
 
 
 ## ***Table of Contents***
+- [***Quick Bio***](#quick-bio)
 - [***Fun Facts About Myself!***](#fun-facts-about-myself)
-- [***My Current In-Game Coding Skill Stats***](#my-current-in-game-coding-skill-stats)
-- [***Featured Completed Projects***](#featured-completed-projects)
+- [***My Current In-Game Coding Skill Stats***](#my-developer-skill-tree)
+- [***Featured Projects***](#featured-projects)
+- [***Complete Project Archive***](#complete-project-archive)
   - [***Personal Projects***](#personal-projects)
   - [***Academic & Research Projects (Post-Secondary)***](#academic--research-projects-post-secondary)
   - [***Academic Projects (High School)***](#academic-projects-high-school)
 - [***Let's Connect!***](#lets-connect)
 
+## ***Quick Bio***
+- I am currently enrolled in the Integrated Mathematics & Computer Science double-major program at Ontario Tech University.
+- I have an extensive background in visual arts, with some experience in digital illustration!
+- I have been programming since I was 15 years old, with the first programming languages I learned in high school being **C#** and **Python**.
+
 ## ***Fun Facts About Myself!***
-- I have been programming since I was 15 years old! I was taught in highschool with the first languages I learned being **C#** and **Python**, and I have loved programming every since!
-- I have an extensive visual arts background and has been drawing since childhood!
-- I started drawing traditionally since I could hold a pencil and I started doing digital artwork since I was 15.
-- I love, Love, ***LOVE*** stuffed animals! Bears and froggies are my favourite!!!
+- I started drawing traditionally since childhood and I started doing digital artwork since I was 15 years old.
+- I have a major soft spot for stuffed animals, especially bears and frogs, which are my absolute favourites!
 - My favourite music genres varies a lot, but some of my favourites include **Melodic Bass**, **Electronic Rock (aka Rocktronic)**, **RNB**, and **Jazz**!
   
-## ***My Current In-Game Coding Skill Stats***
+## ***My Developer Skill Tree***
 <table align="center">
   <thead>
     <tr>
@@ -70,8 +75,20 @@
 </table>
 
 
-## ***Featured Completed Projects***
-- This scroll of ancient magic contains, records, and creates an extensive list of all the personal and academic projects I have completed and worked on over the years! Feel free check them out in you're interested!!! More projects will be added in this list in the future!
+## ***Featured Projects***
+
+| ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***GitHub Respository Link*** |
+|-------|-------|-------|-------|-------|
+| ***Music Recommendation System (Audio Attributes Based)*** | ***This personal project involves the creation of a prototype version of a music recommendation system. This system will examine the features of songs (e.g. BPM, Danceability, Acousticness, Liveliness, Instrumentalness, etc.) across various genres of music and recommend similar songs based on these attributes.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [***Redirect To & View This Project***](https://github.com/Toby-pixelRev/Music_Recommendation_System) |
+| ***IMCS3010U Project: Textual/Binary Classification of Math Vs. Non-Math Textual Content*** | ***This project was developed as a chosen topical project for the IMCS3010U: Integrated Project Course I during the 2025 Fall Semester at Ontario Tech University. Its main purpose is to determine whether a computer is able to differentiate between math and non-math textual content containing shared terms.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python***<br><br> <img width="160" height="100" alt="TeX_logo" src="https://github.com/user-attachments/assets/a7d3baef-b1b2-42fc-b224-dc923930d001"/><br>***TeX*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [***Redirect To & View This Project***](https://github.com/Toby-pixelRev/IMCS3010UProject_TextBinary_Classification_Math_Vs_NonMath "IMCS3010U Project Link") |
+| ***IMCS3020U Project: Investigating Interpretability of BERT for Emotion Classification by Comparing Shapley Additive Explanations (SHAP), Local Interpretable Model-Agnostic Explanations (LIME), and Integrated Gradients*** | ***This project was developed as a chosen topical project for the IMCS3020U: Integrated Project Course II during the 2026 Winter Semester at Ontario Tech University. It aims to compare the methods of explaining the predictions made by BERT so that the process by which they are made is transparent, quantifiable, and trustworthy.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Marian Waffle***](https://github.com/marianwaffle "marianwaffle") <br><br> [***Jin Sutharman***](https://github.com/Jinthushan "Jinthushan") | [***Redirect To & View This Project***](https://github.com/BERTsBagels/IMCS3020U_Project_EmotionClassification_Interpretability/) |
+| ***CSCI2040U Project (2024/2025): CMS*** | ***CMS is a basic catalogue management system that allows authorized users to sign-in as an administrator to add, delete, and edit video game stock stored in it's catalogue. Unauthorized users can only view items in the catalogue, and must login using the administrator username and password to become authorized user. CMS offers a search function to search the catalogue, and the ability to load in inventory from a CSV file.*** | <img width="100" height="100" alt="javascript-logo" src="https://github.com/user-attachments/assets/4eef4127-5c79-48b8-b40e-f69badb7d4ce"/><br>***JavaScript*** <br><br> <img width="100" height="217" alt="Java_programming_language_logo" src="https://github.com/user-attachments/assets/2e2ea840-a6e9-4597-b528-f8b81cd70281"/><br>***Java*** <br><br> <img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/><br>***HTML*** <br><br> <img width="100" height="100" alt="Official_CSS_Logo" src="https://github.com/user-attachments/assets/da233686-d4ec-4cce-9363-1843bb4bd926"/><br>***CSS*** | [***William Wedemire***](https://github.com/TekBot0507 "TekBot0507") <br><br> [***Bryce Gill***](https://github.com/Bryceicle "Bryceicle") <br><br> [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Nathan Aguiar***](https://github.com/buthed010203 "buthed010203") <br><br> [***Jerry Yang***](https://github.com/JerryOT "JerryOT") | [**Redirect To & View This Project**](https://github.com/CircuitCollective/CMS "CSCI2040U (2024/2025) Project Link") |
+
+
+## ***Complete Project Archive***
+<p align="center">
+  This scroll of ancient magic serves as an extensive archive of all my completed quests over the years. This includes a documented collection of the personal, academic, and research projects I have undertaken throughout my journey as a developer! Feel free to explore and learn about the technical and analytical skills, tools, and experiences I have acquired along the way! Additional projects will be added in the near future as new quests unfold.
+</p>
 
 ### ***Personal Projects***
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***GitHub Respository Link*** |
