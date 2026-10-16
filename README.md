@@ -8,7 +8,7 @@
 
 
 ## ***Table of Contents***
-- [***Quick Bio***](#quick-bio)
+- [***Quick Bio***](#quick-biography)
 - [***Fun Facts About Myself!***](#fun-facts-about-myself)
 - [***My Current In-Game Coding Skill Stats***](#my-developer-skill-tree)
 - [***Featured Projects***](#featured-projects)
@@ -18,7 +18,7 @@
   - [***Academic Projects (High School)***](#academic-projects-high-school)
 - [***Let's Connect!***](#lets-connect)
 
-## ***Quick Bio***
+## ***Quick Biography!***
 - I am currently enrolled in the Integrated Mathematics & Computer Science double-major program at Ontario Tech University.
 - I have an extensive background in visual arts, with some experience in digital illustration!
 - I have been programming since I was 15 years old, with the first programming languages I learned in high school being **C#** and **Python**.
