@@ -24,17 +24,50 @@
 - My favourite music genres varies a lot, but some of my favourites include **Melodic Bass**, **Electronic Rock (aka Rocktronic)**, **RNB**, and **Jazz**!
   
 ## ***My Current In-Game Coding Skill Stats***
-| ***Programming/Markup Language*** | ***Current Skill Level Status*** |
-|-------|-------|
-| <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | ***Intermediate*** |
-| <img width="100" height="100" alt="C_Sharp_Logo_2023" src="https://github.com/user-attachments/assets/73f28337-e0dc-4379-9376-d8f0e78f0384"/><br>***C#*** | ***Returning/Relearning*** |
-| <img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/><br>***HTML*** | ***Intermediate*** |
-| <img width="100" height="100" alt="javascript-logo" src="https://github.com/user-attachments/assets/4eef4127-5c79-48b8-b40e-f69badb7d4ce"/><br>***JavaScript*** | ***Intermediate*** |
-| <img width="100" height="100" alt="Official_CSS_Logo" src="https://github.com/user-attachments/assets/da233686-d4ec-4cce-9363-1843bb4bd926"/><br>***CSS*** | ***Intermediate*** |
-| <img width="100" height="120" alt="ISO_C++_Logo" src="https://github.com/user-attachments/assets/64c1fd2e-4232-47d3-8b2e-e8437cc86747"/><br>***C++*** | ***Returning/Relearning*** |
-| <img width="100" height="217" alt="Java_programming_language_logo" src="https://github.com/user-attachments/assets/2e2ea840-a6e9-4597-b528-f8b81cd70281"/><br>***Java*** | ***Returning/Relearning*** |
-| <img width="160" height="100" alt="TeX_logo" src="https://github.com/user-attachments/assets/a7d3baef-b1b2-42fc-b224-dc923930d001"/><br>***TeX*** | ***Beginner*** |
-
+<table align="center">
+  <thead>
+    <tr>
+      <th><strong><em>Programming/Markup Language</em></strong></th>
+      <th><strong><em>Current Skill Level Status</em></strong></th>
+    </tr>
+  </thead>
+  
+  <tbody>
+    <tr>
+      <td>
+        <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br><strong><em>Python</em></strong></td>
+      <td><strong><em>Intermediate</em></strong></td>
+    </tr>
+    <tr>
+      <td><img width="100" height="100" alt="C_Sharp_Logo_2023" src="https://github.com/user-attachments/assets/73f28337-e0dc-4379-9376-d8f0e78f0384"/><br><strong><em>C#</em></strong></td>
+      <td><strong><em>Returning/Relearning</em></strong></td>
+    </tr>
+    <tr>
+      <td><img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/><br><strong><em>HTML</em></strong></td>
+      <td><strong><em>Intermediate</em></strong></td>
+    </tr>
+    <tr>
+      <td><img width="100" height="100" alt="javascript-logo" src="https://github.com/user-attachments/assets/4eef4127-5c79-48b8-b40e-f69badb7d4ce"/><br><strong><em>JavaScript</em></strong></td>
+      <td><strong><em>Intermediate</em></strong></td>
+    </tr>
+    <tr>
+      <td><img width="100" height="100" alt="Official_CSS_Logo" src="https://github.com/user-attachments/assets/da233686-d4ec-4cce-9363-1843bb4bd926"/><br><strong><em>CSS</em></strong></td>
+      <td><strong><em>Intermediate</em></strong></td>
+    </tr>
+    <tr>
+      <td><img width="100" height="120" alt="ISO_C++_Logo" src="https://github.com/user-attachments/assets/64c1fd2e-4232-47d3-8b2e-e8437cc86747"/><br><strong><em>C++</em></strong></td>
+      <td><strong><em>Returning/Relearning</em></strong></td>
+    </tr>
+    <tr>
+      <td><img width="100" height="217" alt="Java_programming_language_logo" src="https://github.com/user-attachments/assets/2e2ea840-a6e9-4597-b528-f8b81cd70281"/><br><strong><em>Java</em></strong></td>
+      <td><strong><em>Returning/Relearning</em></strong></td>
+    </tr>
+    <tr>
+      <td><img width="160" height="100" alt="TeX_logo" src="https://github.com/user-attachments/assets/a7d3baef-b1b2-42fc-b224-dc923930d001"/><br><strong><em>TeX</em></strong></td>
+      <td><strong><em>Beginner</em></strong></td>
+    </tr>
+  </tbody>
+</table>
 
 
 ## ***Featured Completed Projects***
