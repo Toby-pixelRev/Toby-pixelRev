@@ -8,7 +8,7 @@
 
 
 ## ***Table of Contents***
-- [***Quick Bio***](#quick-biography)
+- [***Quick Biography!***](#quick-biography)
 - [***Fun Facts About Myself!***](#fun-facts-about-myself)
 - [***My Current In-Game Coding Skill Stats***](#my-developer-skill-tree)
 - [***Featured Projects***](#featured-projects)
