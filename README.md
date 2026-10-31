@@ -1,13 +1,15 @@
 <h1 align="center">
-  <strong><em>Welcome To My Programming Realm!</em></strong> 
+ <strong><em>Welcome To My Programming Realm!</em></strong> 
 </h1>
 
 <p align="center">
   Hello fellow adventurer! My name is Tobenna Nnaobi. I'm a developer in-training currently enrolled as a student in the Integrated Mathematics & Computer Science double-major program at Ontario Tech University. With a background in Visual Arts, I enjoy viewing software development through an artistic lens, combining technical skills with creativity to discover innovative solutions to complex challenges. I also have a strong interest in front-end development and Natural Language Processing, and I am always looking for opportunities to further my skills and grow as a developer. I humbly invite you to explore this programming realm, where you can learn more about my projects, experiences, and interests as I continue my journey through the world of software development!
 </p>
 
+<h2 align="center">
+ ## <strong><em>Table of Contents</em></strong> 
+</h2>
 
-## ***Table of Contents***
 - [***Quick Biography!***](#quick-biography)
 - [***Fun Facts About Myself!***](#fun-facts-about-myself)
 - [***My Current In-Game Coding Skill Stats***](#my-developer-skill-tree)
@@ -18,18 +20,26 @@
   - [***Academic Projects (High School)***](#academic-projects-high-school)
 - [***Let's Connect!***](#lets-connect)
 
-## ***Quick Biography!***
+<h2 id="quick-biography" align="center">
+  <strong><em>Quick Biography!</em></strong> 
+</h2>
+
 - I am currently enrolled in the Integrated Mathematics & Computer Science double-major program at Ontario Tech University.
 - I have an extensive background in visual arts, with some experience in digital illustration!
 - I have been programming since I was 15 years old, with the first programming languages I learned in high school being **C#** and **Python**.
 
-## ***Fun Facts About Myself!***
+<h2 id="fun-facts-about-myself" align="center">
+  <strong><em>Fun Facts About Myself!</em></strong> 
+</h2>
+
 - I started drawing traditionally since childhood and I started doing digital artwork since I was 15 years old.
 - I have a major soft spot for stuffed animals, especially bears and frogs, which are my absolute favourites!
 - My favourite music genres varies a lot, but some of my favourites include **Melodic Bass**, **Electronic Rock (aka Rocktronic)**, **RNB**, and **Jazz**!
 
+<h2 id="my-developer-skill-tree" align="center">
+  <strong><em>My Developer Skill Tree</em></strong> 
+</h2>
 
-## ***My Developer Skill Tree***
 <table align="center">
   <thead>
     <tr>
@@ -76,9 +86,10 @@
 </table>
 
 
+<h2 id="featured-projects" align="center">
+  <strong><em>Featured Projects</em></strong> 
+</h2>
 
-
-## ***Featured Projects***
 <p align="center">
   Within this enchanted scroll lies a collection of featured projects drawn from my entire archive of completed adventures. These projects represent some of my most memorable journeys, showcasing my technical, analytical, and creative skills that I have honed as a developer! Feel free to venture forth and discover the skills, tools, and experiences that I have gained through these projects.
 </p>
@@ -92,12 +103,18 @@
 | ***CSCI3052U Project: Knowledge Graph Construction for Cultural Contextualization [Lee Language Lab ($`L^{3}`$)]*** | ***This project was developed as a chosen topical project for the CSCI3052U: Machine Learning I course during the 2026 Fall Semester at Ontario Tech University. It aims to conduct a systematic literature review to identify gaps in current cultural contextualization approaches, with a particular focus on the datasets and methodologies used to encode cultural knowledge. The review will analyze cultural characteristics embedded in existing datasets, including social norms, values, beliefs, traditions, emotions, identity markers, power relations, communication styles, and socio-historical narratives.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Raya Jeyachandren***](https://github.com/20Nova02 "20Nova02") <br><br> [***Ellie Cunningham***](https://github.com/Ellie-Cunningham "Ellie-Cunningham") <br><br> [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Tahoor Sheikh***](https://github.com/TahoorSheikh "TahoorSheikh") <br><br> [***Russell Manalo***](https://github.com/russell925 "russell925")  | *TBA* |
 
 
-## ***Complete Project Archive***
+<h2 id="complete-project-archive" align="center">
+  <strong><em>Complete Project Archive</em></strong> 
+</h2>
+
 <p align="center">
   This scroll of ancient magic serves as an extensive archive of all my completed quests over the years. This includes a documented collection of the personal, academic, and research projects I have undertaken throughout my journey as a developer! Feel free to explore and learn about the technical and analytical skills, tools, and experiences I have acquired along the way! Additional projects will be added in the near future as new quests unfold.
 </p>
 
-### ***Personal Projects***
+<h3 id="personal-projects" align="center">
+  <strong><em>Personal Projects</em></strong> 
+</h3>
+
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***GitHub Respository Link*** |
 |-------|-------|-------|-------|-------| 
 | ***Music Recommendation System (Audio Attributes Based)*** | ***This personal project involves the creation of a prototype version of a music recommendation system. This system will examine the features of songs (e.g. BPM, Danceability, Acousticness, Liveliness, Instrumentalness, etc.) across various genres of music and recommend similar songs based on these attributes.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [***Redirect To & View This Project***](https://github.com/Toby-pixelRev/Music_Recommendation_System) |
@@ -111,7 +128,11 @@
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 
-### ***Academic & Research Projects (Post-Secondary)***
+
+<h3 id="academic--research-projects-post-secondary" align="center">
+  <strong><em>Academic & Research Projects (Post-Secondary)</em></strong> 
+</h3>
+
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***GitHub Respository Link*** |
 |-------|-------|-------|-------|-------|
 | ***IMCS4410U & IMCS4420U: TBA***| *TBA* | *TBA* | *TBA* | *TBA* |
@@ -126,7 +147,11 @@
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 | *TBA* | *TBA* | *TBA* | *TBA* | *TBA* |
 
-### ***Academic Projects (High School)***
+
+<h3 id="academic-projects-high-school" align="center">
+  <strong><em>Academic Projects (High School)</em></strong> 
+</h3>
+
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***GitHub Respository Link*** |
 |-------|-------|-------|-------|-------| 
 | ***ICS201 Game Maker 8 Projects (February 2020 - June 2020)*** | ***This project contains a detailed collection of every video game project I created using Game Maker 8 during my Grade 10 high school education, with a detailed list of each project.*** | <img width="250" height="250" alt="gmlogo8" src="https://github.com/user-attachments/assets/ce8a9b0e-c459-4755-86c4-86a5f773a114" /><br>***GameMaker Language (GML)*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [**Redirect To & View These Projects**](https://github.com/Toby-pixelRev/ICS201_GameMaker8_Projects) |
@@ -149,8 +174,10 @@
 | ***ICS4U1-01: Vowel Counter*** | *TBA* | <img width="100" height="100" alt="C_Sharp_Logo_2023" src="https://github.com/user-attachments/assets/73f28337-e0dc-4379-9376-d8f0e78f0384"/><br>***C#*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [**Redirect To & View This Project**]() |
 
 
+<h2 id="lets-connect" align="center">
+  <strong><em>Let's Connect!</em></strong> 
+</h2>
 
-## ***Let's Connect!***
 <p align="center">
   <a href="https://github.com/Toby-pixelRev/">
     <img width="244" height="81" alt="GitHub_Lockup_White_Clearspace" src="https://github.com/user-attachments/assets/428e9715-2de8-4f51-a446-02bdc940f843"/>
