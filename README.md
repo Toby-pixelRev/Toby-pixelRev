@@ -7,7 +7,7 @@
 </p>
 
 <h2 align="center">
- ## <strong><em>Table of Contents</em></strong> 
+ <strong><em>Table of Contents</em></strong> 
 </h2>
 
 - [***Quick Biography!***](#quick-biography)
