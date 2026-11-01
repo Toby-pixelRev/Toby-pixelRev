@@ -6,6 +6,8 @@
   Hello fellow adventurer! My name is Tobenna Nnaobi. I'm a developer in-training currently enrolled as a student in the Integrated Mathematics & Computer Science double-major program at Ontario Tech University. With a background in Visual Arts, I enjoy viewing software development through an artistic lens, combining technical skills with creativity to discover innovative solutions to complex challenges. I also have a strong interest in front-end development and Natural Language Processing, and I am always looking for opportunities to further my skills and grow as a developer. I humbly invite you to explore this programming realm, where you can learn more about my projects, experiences, and interests as I continue my journey through the world of software development!
 </p>
 
+<br><img width="1920" height="1080" alt="Tobenna_Nnaobi_GitHubProfile_Banner" src="https://github.com/user-attachments/assets/efb71b8d-7293-49a5-8324-3d09ae17db37" />
+
 <h2 align="center">
  <strong><em>Table of Contents</em></strong> 
 </h2>
