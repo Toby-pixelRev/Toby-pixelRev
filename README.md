@@ -22,8 +22,6 @@
 | ***CSCI3052U Project: LLM Training for Cultural Alignment [Lee Language Lab ($`L^{3}`$)]*** | ***This project was developed as a chosen topical project for the CSCI3052U: Machine Learning I course during the 2026 Fall Semester at Ontario Tech University. It aims to conduct a systematic literature review to identify gaps in current cultural contextualization approaches, with a particular focus on the datasets and methodologies used to encode cultural knowledge. The review will analyze cultural characteristics embedded in existing datasets, including social norms, values, beliefs, traditions, emotions, identity markers, power relations, communication styles, and socio-historical narratives. Specifically, it aims to investigate a common form of multi-LLM collaboration: "debate" using a Multi-Agent Debate framework, where two LLM agents debate over the given scenario and collaboratively arrive at a final decision with a judge LLM.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Raya Jeyachandren***](https://github.com/20Nova02 "20Nova02") <br><br> [***Ellie Cunningham***](https://github.com/Ellie-Cunningham "Ellie-Cunningham") <br><br> [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Tahoor Sheikh***](https://github.com/TahoorSheikh "TahoorSheikh") <br><br> [***Russell Manalo***](https://github.com/russell925 "russell925")  | ***Academic*** |
 | ***CSCI3060U Project: Digital Distribution Service for Videogames*** | ***This project was developed as an assigned topical project for the CSCI3060U: Software Quality Assurance course during the 2026 Fall Semester at Ontario Tech University. It aims to be is a Digital Distribution Service for Videogames (similar to Steam). The system consists of two parts: The Front End, a point of purchase terminal for buying and selling games (written in C++) and The Back End, an overnight batch processor to maintain and update a master games file intended to run each day at 12:00am (written in Python). Both parts will be run as console applications, that is, they are to be invoked from a command line and use text and text file input/output only.*** | <img width="100" height="120" alt="ISO_C++_Logo" src="https://github.com/user-attachments/assets/64c1fd2e-4232-47d3-8b2e-e8437cc86747"/><br>***C++*** <br><br> <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Yannis Munayi***](https://github.com/Yannis-Munayi "Yannis-Munayi") <br><br> [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Jeet Ray***](https://github.com/sylvorg "sylvorg") | ***Academic*** |
 
-
-
 <h2 align="center">
  <strong><em>Table of Contents</em></strong> 
 </h2>
@@ -66,7 +64,7 @@
     </tr>
     <tbody>
      <tr>
-      <td>Seasoned Spellcaster (Intermediate)</td>
+      <td><strong><em>Seasoned Spellcaster (Intermediate)</em></strong></td>
       <td>
        <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/>
        <img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/>
@@ -75,11 +73,11 @@
       </td>
      </tr>
      <tr>
-      <td>Arcane Familiarity (Beginner)</td>
+      <td><strong><em>Arcane Familiarity (Beginner)</em></strong></td>
       <td><img width="160" height="100" alt="TeX_logo" src="https://github.com/user-attachments/assets/a7d3baef-b1b2-42fc-b224-dc923930d001"/></td>
      </tr>
      <tr>
-      <td>Wizard-In Training (Returning/Relearning)</td>
+      <td><strong><em>Wizard-In Training (Returning/Relearning)</em></strong></td>
       <td>
        <img width="100" height="100" alt="C_Sharp_Logo_2023" src="https://github.com/user-attachments/assets/73f28337-e0dc-4379-9376-d8f0e78f0384"/>
        <img width="100" height="120" alt="ISO_C++_Logo" src="https://github.com/user-attachments/assets/64c1fd2e-4232-47d3-8b2e-e8437cc86747"/>
@@ -88,7 +86,6 @@
      </tr>
     </tbody>
   </thead>
- 
 </table>
 
 
