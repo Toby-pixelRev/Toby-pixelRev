@@ -6,7 +6,23 @@
   Hello fellow adventurer! My name is Tobenna Nnaobi. I'm a developer in-training currently enrolled as a student in the Integrated Mathematics & Computer Science double-major program at Ontario Tech University. With a background in Visual Arts, I enjoy viewing software development through an artistic lens, combining technical skills with creativity to discover innovative solutions to complex challenges. I also have a strong interest in front-end development and Natural Language Processing, and I am always looking for opportunities to further my skills and grow as a developer. I humbly invite you to explore this programming realm, where you can learn more about my projects, experiences, and interests as I continue my journey through the world of software development!
 </p>
 
-<br><img width="1920" height="1080" alt="Tobenna_Nnaobi_GitHubProfile_Banner" src="https://github.com/user-attachments/assets/efb71b8d-7293-49a5-8324-3d09ae17db37" />
+<br>
+<p align="center">
+ <img width="960" height="540" alt="Tobenna_Nnaobi_GitHubProfile_Banner" src="https://github.com/user-attachments/assets/efb71b8d-7293-49a5-8324-3d09ae17db37" />
+</p>
+<br>
+
+<h2 align="center">
+  <strong><em>Current Quest Log</em></strong> 
+</h2>
+
+| ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***Quest Type*** |
+|-------|-------|-------|-------|-------|
+| ***Stereo Archive (Audio Cataloguing System)*** | ***Stereo Archive is a web-based cataloguing application using for uploading, saving, storing, and viewing audio files. The goal of Stereo Archive is to create and provide a platform for aspiring voice talents to employers in the recording industry.*** | <img width="100" height="100" alt="javascript-logo" src="https://github.com/user-attachments/assets/4eef4127-5c79-48b8-b40e-f69badb7d4ce"/><br>***JavaScript*** <br><br> <img width="100" height="217" alt="Java_programming_language_logo" src="https://github.com/user-attachments/assets/2e2ea840-a6e9-4597-b528-f8b81cd70281"/><br>***Java*** <br><br> <img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/><br>***HTML*** <br><br> <img width="100" height="100" alt="Official_CSS_Logo" src="https://github.com/user-attachments/assets/da233686-d4ec-4cce-9363-1843bb4bd926"/><br>***CSS*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | ***Personal*** |
+| ***CSCI3052U Project: LLM Training for Cultural Alignment [Lee Language Lab ($`L^{3}`$)]*** | ***This project was developed as a chosen topical project for the CSCI3052U: Machine Learning I course during the 2026 Fall Semester at Ontario Tech University. It aims to conduct a systematic literature review to identify gaps in current cultural contextualization approaches, with a particular focus on the datasets and methodologies used to encode cultural knowledge. The review will analyze cultural characteristics embedded in existing datasets, including social norms, values, beliefs, traditions, emotions, identity markers, power relations, communication styles, and socio-historical narratives. Specifically, it aims to investigate a common form of multi-LLM collaboration: "debate" using a Multi-Agent Debate framework, where two LLM agents debate over the given scenario and collaboratively arrive at a final decision with a judge LLM.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Raya Jeyachandren***](https://github.com/20Nova02 "20Nova02") <br><br> [***Ellie Cunningham***](https://github.com/Ellie-Cunningham "Ellie-Cunningham") <br><br> [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Tahoor Sheikh***](https://github.com/TahoorSheikh "TahoorSheikh") <br><br> [***Russell Manalo***](https://github.com/russell925 "russell925")  | ***Academic*** |
+| ***CSCI3060U Project: Digital Distribution Service for Videogames*** | ***This project was developed as an assigned topical project for the CSCI3060U: Software Quality Assurance course during the 2026 Fall Semester at Ontario Tech University. It aims to be is a Digital Distribution Service for Videogames (similar to Steam). The system consists of two parts: The Front End, a point of purchase terminal for buying and selling games (written in C++) and The Back End, an overnight batch processor to maintain and update a master games file intended to run each day at 12:00am (written in Python). Both parts will be run as console applications, that is, they are to be invoked from a command line and use text and text file input/output only.*** | <img width="100" height="120" alt="ISO_C++_Logo" src="https://github.com/user-attachments/assets/64c1fd2e-4232-47d3-8b2e-e8437cc86747"/><br>***C++*** <br><br> <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Yannis Munayi***](https://github.com/Yannis-Munayi "Yannis-Munayi") <br><br> [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Jeet Ray***](https://github.com/sylvorg "sylvorg") | ***Academic*** |
+
+
 
 <h2 align="center">
  <strong><em>Table of Contents</em></strong> 
@@ -43,48 +59,36 @@
 </h2>
 
 <table align="center">
-  <thead>
+   <thead>
     <tr>
-      <th><strong><em>Programming/Markup Language</em></strong></th>
-      <th><strong><em>Current Skill Level Status</em></strong></th>
+      <th><strong><em>Level Status</em></strong></th>
+      <th><strong><em>Programming/Markup Language(s)</em></strong></th>
     </tr>
-  </thead>
-  
-  <tbody>
-    <tr>
+    <tbody>
+     <tr>
+      <td>Seasoned Spellcaster (Intermediate)</td>
       <td>
-        <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br><strong><em>Python</em></strong></td>
-      <td><strong><em>Intermediate</em></strong></td>
-    </tr>
-    <tr>
-      <td><img width="100" height="100" alt="C_Sharp_Logo_2023" src="https://github.com/user-attachments/assets/73f28337-e0dc-4379-9376-d8f0e78f0384"/><br><strong><em>C#</em></strong></td>
-      <td><strong><em>Returning/Relearning</em></strong></td>
-    </tr>
-    <tr>
-      <td><img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/><br><strong><em>HTML</em></strong></td>
-      <td><strong><em>Intermediate</em></strong></td>
-    </tr>
-    <tr>
-      <td><img width="100" height="100" alt="javascript-logo" src="https://github.com/user-attachments/assets/4eef4127-5c79-48b8-b40e-f69badb7d4ce"/><br><strong><em>JavaScript</em></strong></td>
-      <td><strong><em>Intermediate</em></strong></td>
-    </tr>
-    <tr>
-      <td><img width="100" height="100" alt="Official_CSS_Logo" src="https://github.com/user-attachments/assets/da233686-d4ec-4cce-9363-1843bb4bd926"/><br><strong><em>CSS</em></strong></td>
-      <td><strong><em>Intermediate</em></strong></td>
-    </tr>
-    <tr>
-      <td><img width="100" height="120" alt="ISO_C++_Logo" src="https://github.com/user-attachments/assets/64c1fd2e-4232-47d3-8b2e-e8437cc86747"/><br><strong><em>C++</em></strong></td>
-      <td><strong><em>Returning/Relearning</em></strong></td>
-    </tr>
-    <tr>
-      <td><img width="100" height="217" alt="Java_programming_language_logo" src="https://github.com/user-attachments/assets/2e2ea840-a6e9-4597-b528-f8b81cd70281"/><br><strong><em>Java</em></strong></td>
-      <td><strong><em>Returning/Relearning</em></strong></td>
-    </tr>
-    <tr>
-      <td><img width="160" height="100" alt="TeX_logo" src="https://github.com/user-attachments/assets/a7d3baef-b1b2-42fc-b224-dc923930d001"/><br><strong><em>TeX</em></strong></td>
-      <td><strong><em>Beginner</em></strong></td>
-    </tr>
-  </tbody>
+       <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/>
+       <img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/>
+       <img width="100" height="100" alt="javascript-logo" src="https://github.com/user-attachments/assets/4eef4127-5c79-48b8-b40e-f69badb7d4ce"/>
+       <img width="100" height="100" alt="Official_CSS_Logo" src="https://github.com/user-attachments/assets/da233686-d4ec-4cce-9363-1843bb4bd926"/>
+      </td>
+     </tr>
+     <tr>
+      <td>Arcane Familiarity (Beginner)</td>
+      <td><img width="160" height="100" alt="TeX_logo" src="https://github.com/user-attachments/assets/a7d3baef-b1b2-42fc-b224-dc923930d001"/></td>
+     </tr>
+     <tr>
+      <td>Wizard-In Training (Returning/Relearning)</td>
+      <td>
+       <img width="100" height="100" alt="C_Sharp_Logo_2023" src="https://github.com/user-attachments/assets/73f28337-e0dc-4379-9376-d8f0e78f0384"/>
+       <img width="100" height="120" alt="ISO_C++_Logo" src="https://github.com/user-attachments/assets/64c1fd2e-4232-47d3-8b2e-e8437cc86747"/>
+       <img width="100" height="217" alt="Java_programming_language_logo" src="https://github.com/user-attachments/assets/2e2ea840-a6e9-4597-b528-f8b81cd70281"/>
+      </td>
+     </tr>
+    </tbody>
+  </thead>
+ 
 </table>
 
 
@@ -102,10 +106,6 @@
 | ***IMCS3010U Project: Textual/Binary Classification of Math Vs. Non-Math Textual Content*** | ***This project was developed as a chosen topical project for the IMCS3010U: Integrated Project Course I during the 2025 Fall Semester at Ontario Tech University. Its main purpose is to determine whether a computer is able to differentiate between math and non-math textual content containing shared terms.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python***<br><br> <img width="160" height="100" alt="TeX_logo" src="https://github.com/user-attachments/assets/a7d3baef-b1b2-42fc-b224-dc923930d001"/><br>***TeX*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [***Redirect To & View This Project***](https://github.com/Toby-pixelRev/IMCS3010UProject_TextBinary_Classification_Math_Vs_NonMath "IMCS3010U Project Link") |
 | ***IMCS3020U Project: Investigating Interpretability of BERT for Emotion Classification by Comparing Shapley Additive Explanations (SHAP), Local Interpretable Model-Agnostic Explanations (LIME), and Integrated Gradients*** | ***This project was developed as a chosen topical project for the IMCS3020U: Integrated Project Course II during the 2026 Winter Semester at Ontario Tech University. It aims to compare the methods of explaining the predictions made by BERT so that the process by which they are made is transparent, quantifiable, and trustworthy.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Marian Waffle***](https://github.com/marianwaffle "marianwaffle") <br><br> [***Jin Sutharman***](https://github.com/Jinthushan "Jinthushan") | [***Redirect To & View This Project***](https://github.com/BERTsBagels/IMCS3020U_Project_EmotionClassification_Interpretability/) |
 | ***CSCI2040U Project (2024/2025): CMS*** | ***CMS is a basic catalogue management system that allows authorized users to sign-in as an administrator to add, delete, and edit video game stock stored in it's catalogue. Unauthorized users can only view items in the catalogue, and must login using the administrator username and password to become authorized user. CMS offers a search function to search the catalogue, and the ability to load in inventory from a CSV file.*** | <img width="100" height="100" alt="javascript-logo" src="https://github.com/user-attachments/assets/4eef4127-5c79-48b8-b40e-f69badb7d4ce"/><br>***JavaScript*** <br><br> <img width="100" height="217" alt="Java_programming_language_logo" src="https://github.com/user-attachments/assets/2e2ea840-a6e9-4597-b528-f8b81cd70281"/><br>***Java*** <br><br> <img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/><br>***HTML*** <br><br> <img width="100" height="100" alt="Official_CSS_Logo" src="https://github.com/user-attachments/assets/da233686-d4ec-4cce-9363-1843bb4bd926"/><br>***CSS*** | [***William Wedemire***](https://github.com/TekBot0507 "TekBot0507") <br><br> [***Bryce Gill***](https://github.com/Bryceicle "Bryceicle") <br><br> [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Nathan Aguiar***](https://github.com/buthed010203 "buthed010203") <br><br> [***Jerry Yang***](https://github.com/JerryOT "JerryOT") | [**Redirect To & View This Project**](https://github.com/CircuitCollective/CMS "CSCI2040U (2024/2025) Project Link") |
-| ***CSCI3052U Project: LLM Training for Cultural Alignment [Lee Language Lab ($`L^{3}`$)]*** | ***This project was developed as a chosen topical project for the CSCI3052U: Machine Learning I course during the 2026 Fall Semester at Ontario Tech University. It aims to conduct a systematic literature review to identify gaps in current cultural contextualization approaches, with a particular focus on the datasets and methodologies used to encode cultural knowledge. The review will analyze cultural characteristics embedded in existing datasets, including social norms, values, beliefs, traditions, emotions, identity markers, power relations, communication styles, and socio-historical narratives. Specifically, it aims to investigate a common form of multi-LLM collaboration: "debate" using a Multi-Agent Debate framework, where two LLM agents debate over the given scenario and collaboratively arrive at a final decision with a judge LLM.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Raya Jeyachandren***](https://github.com/20Nova02 "20Nova02") <br><br> [***Ellie Cunningham***](https://github.com/Ellie-Cunningham "Ellie-Cunningham") <br><br> [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Tahoor Sheikh***](https://github.com/TahoorSheikh "TahoorSheikh") <br><br> [***Russell Manalo***](https://github.com/russell925 "russell925")  | *TBA* |
-| ***CSCI3060U Project: Digital Distribution Service for Videogames*** | ***This project was developed as an assigned topical project for the CSCI3060U: Software Quality Assurance course during the 2026 Fall Semester at Ontario Tech University. It aims to be is a Digital Distribution Service for Videogames (similar to Steam). The system consists of two parts: The Front End, a point of purchase terminal for buying and selling games (written in C++) and The Back End, an overnight batch processor to maintain and update a master games file intended to run each day at 12:00am (written in Python). Both parts will be run as console applications, that is, they are to be invoked from a command line and use text and text file input/output only.*** | <img width="100" height="120" alt="ISO_C++_Logo" src="https://github.com/user-attachments/assets/64c1fd2e-4232-47d3-8b2e-e8437cc86747"/><br>***C++*** <br><br> <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Yannis Munayi***](https://github.com/Yannis-Munayi "Yannis-Munayi") <br><br> [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Jeet Ray***](https://github.com/sylvorg "sylvorg") | *TBA* |
-| ***Stereo Archive (Audio Cataloguing System)*** | ***Stereo Archive is a web-based cataloguing application using for uploading, saving, storing, and viewing audio files. The goal of Stereo Archive is to create and provide a platform for aspiring voice talents to employers in the recording industry.*** | <img width="100" height="100" alt="javascript-logo" src="https://github.com/user-attachments/assets/4eef4127-5c79-48b8-b40e-f69badb7d4ce"/><br>***JavaScript*** <br><br> <img width="100" height="217" alt="Java_programming_language_logo" src="https://github.com/user-attachments/assets/2e2ea840-a6e9-4597-b528-f8b81cd70281"/><br>***Java*** <br><br> <img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/><br>***HTML*** <br><br> <img width="100" height="100" alt="Official_CSS_Logo" src="https://github.com/user-attachments/assets/da233686-d4ec-4cce-9363-1843bb4bd926"/><br>***CSS*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | *TBA* |
-
 
 <h2 id="complete-project-archive" align="center">
   <strong><em>Complete Project Archive</em></strong> 
@@ -122,7 +122,6 @@
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***GitHub Respository Link*** |
 |-------|-------|-------|-------|-------| 
 | ***Music Recommendation System (Audio Attributes Based)*** | ***This personal project involves the creation of a prototype version of a music recommendation system. This system will examine the features of songs (e.g. BPM, Danceability, Acousticness, Liveliness, Instrumentalness, etc.) across various genres of music and recommend similar songs based on these attributes.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [***Redirect To & View This Project***](https://github.com/Toby-pixelRev/Music_Recommendation_System) |
-| ***Stereo Archive (Audio Cataloguing System)*** | ***Stereo Archive is a web-based cataloguing application using for uploading, saving, storing, and viewing audio files. The goal of Stereo Archive is to create and provide a platform for aspiring voice talents to employers in the recording industry.*** | <img width="100" height="100" alt="javascript-logo" src="https://github.com/user-attachments/assets/4eef4127-5c79-48b8-b40e-f69badb7d4ce"/><br>***JavaScript*** <br><br> <img width="100" height="217" alt="Java_programming_language_logo" src="https://github.com/user-attachments/assets/2e2ea840-a6e9-4597-b528-f8b81cd70281"/><br>***Java*** <br><br> <img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/><br>***HTML*** <br><br> <img width="100" height="100" alt="Official_CSS_Logo" src="https://github.com/user-attachments/assets/da233686-d4ec-4cce-9363-1843bb4bd926"/><br>***CSS*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | *TBA* |
 
 
 <h3 id="academic--research-projects-post-secondary" align="center">
