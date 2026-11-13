@@ -78,8 +78,8 @@
       <td>
        <img width="160" height="100" alt="TeX_logo" src="https://github.com/user-attachments/assets/a7d3baef-b1b2-42fc-b224-dc923930d001"/>
        <img width="200" height="154" alt="500px-Node js_logo svg" src="https://github.com/user-attachments/assets/909a293d-93bf-41b0-9c9c-8c0c99bc75c8"/>
-       <img width="150" height="116" alt="500px-React_Logo_SVG svg" src="https://github.com/user-attachments/assets/906688a2-2b15-4d30-8c6f-9b7073f06a85" />
-       <img width="190" height="190" alt="jsx" src="https://github.com/user-attachments/assets/a78b1248-de48-4630-bc87-1ea8969180ed"/>
+       <img width="130" height="116" alt="500px-React_Logo_SVG svg" src="https://github.com/user-attachments/assets/906688a2-2b15-4d30-8c6f-9b7073f06a85" />
+       <img width="100" height="100" alt="jsx" src="https://github.com/user-attachments/assets/a78b1248-de48-4630-bc87-1ea8969180ed"/>
       </td>
      </tr>
      <tr>
