@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  Hello fellow adventurer! My name is Tobenna Nnaobi. I'm a developer in-training currently enrolled as a student in the Integrated Mathematics & Computer Science double-major program at Ontario Tech University. With a background in Visual Arts, I enjoy viewing software development through an artistic lens, combining technical skills with creativity to discover innovative solutions to complex challenges. I also have a strong interest in front-end development and Natural Language Processing, and I am always looking for opportunities to further my skills and grow as a developer. I humbly invite you to explore this programming realm, where you can learn more about my projects, experiences, and interests as I continue my journey through the world of software development!
+  <strong><em>Hello fellow adventurer! My name is Tobenna Nnaobi. I'm a developer in-training currently enrolled as a student in the Integrated Mathematics & Computer Science double-major program at Ontario Tech University. With a background in Visual Arts, I enjoy viewing software development through an artistic lens, combining technical skills with creativity to discover innovative solutions to complex challenges. I also have a strong interest in front-end development and Natural Language Processing, and I am always looking for opportunities to further my skills and grow as a developer. I humbly invite you to explore this programming realm, where you can learn more about my projects, experiences, and interests as I continue my journey through the world of software development!</em></strong>
 </p>
 
 <br>
@@ -41,17 +41,17 @@
   <strong><em>Quick Biography!</em></strong> 
 </h2>
 
-- I am currently enrolled in the Integrated Mathematics & Computer Science double-major program at Ontario Tech University.
-- I have an extensive background in visual arts, with some experience in digital illustration!
-- I have been programming since I was 15 years old, with the first programming languages I learned in high school being **C#** and **Python**.
+- **I am currently enrolled in the Integrated Mathematics & Computer Science double-major program at Ontario Tech University.**
+- **I have an extensive background in visual arts, with some experience in digital illustration!**
+- **I have been programming since I was 15 years old, with the first programming languages I learned in high school being C# and Python**.
 
 <h2 id="fun-facts-about-myself" align="center">
   <strong><em>Fun Facts About Myself!</em></strong> 
 </h2>
 
-- I started drawing traditionally since childhood and I started doing digital artwork since I was 15 years old.
-- I have a major soft spot for stuffed animals, especially bears and frogs, which are my absolute favourites!
-- My favourite music genres varies a lot, but some of my favourites include **Melodic Bass**, **Electronic Rock (aka Rocktronic)**, **RNB**, and **Jazz**!
+- **I started drawing traditionally since childhood and I started doing digital artwork since I was 15 years old.**
+- **I have a major soft spot for stuffed animals, especially bears and frogs, which are my absolute favourites!**
+- **My favourite music genres varies a lot, but some of my favourites include Melodic Bass, Electronic Rock (aka Rocktronic), RNB, and Jazz**!
 
 <h2 id="my-developer-skill-tree" align="center">
   <strong><em>My Developer Skill Tree</em></strong> 
@@ -100,7 +100,7 @@
 </h2>
 
 <p align="center">
-  Within this enchanted scroll lies a collection of featured projects drawn from my entire archive of completed adventures. These projects represent some of my most memorable journeys, showcasing my technical, analytical, and creative skills that I have honed as a developer! Feel free to venture forth and discover the skills, tools, and experiences that I have gained through these projects.
+  <strong><em>Within this enchanted scroll lies a collection of featured projects drawn from my entire archive of completed adventures. These projects represent some of my most memorable journeys, showcasing my technical, analytical, and creative skills that I have honed as a developer! Feel free to venture forth and discover the skills, tools, and experiences that I have gained through these projects.</em></strong> 
 </p>
 
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***GitHub Respository Link*** |
@@ -115,7 +115,7 @@
 </h2>
 
 <p align="center">
-  This scroll of ancient magic serves as an extensive archive of all my completed quests over the years. This includes a documented collection of the personal, academic, and research projects I have undertaken throughout my journey as a developer! Feel free to explore and learn about the technical and analytical skills, tools, and experiences I have acquired along the way! Additional projects will be added in the near future as new quests unfold.
+  <strong><em>This scroll of ancient magic serves as an extensive archive of all my completed quests over the years. This includes a documented collection of the personal, academic, and research projects I have undertaken throughout my journey as a developer! Feel free to explore and learn about the technical and analytical skills, tools, and experiences I have acquired along the way! Additional projects will be added in the near future as new quests unfold.</em></strong> 
 </p>
 
 <h3 id="personal-projects" align="center">
