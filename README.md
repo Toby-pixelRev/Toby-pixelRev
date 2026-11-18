@@ -1,5 +1,5 @@
 <h1 align="center">
- <strong><em>Welcome To My Programming Realm!</em></strong> 
+ <img width="1920" height="191" alt="Welcome_GitHubProfile_Header" src="https://github.com/user-attachments/assets/58de4c6b-8125-4371-8f38-5404bd05a768" />
 </h1>
 
 <p align="center">
