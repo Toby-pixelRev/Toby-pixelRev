@@ -88,6 +88,7 @@
        <img width="100" height="100" alt="C_Sharp_Logo_2023" src="https://github.com/user-attachments/assets/73f28337-e0dc-4379-9376-d8f0e78f0384"/>
        <img width="100" height="120" alt="ISO_C++_Logo" src="https://github.com/user-attachments/assets/64c1fd2e-4232-47d3-8b2e-e8437cc86747"/>
        <img width="100" height="200" alt="Java_programming_language_logo" src="https://github.com/user-attachments/assets/2e2ea840-a6e9-4597-b528-f8b81cd70281"/>
+       <img width="238" height="238" alt="square" src="https://github.com/user-attachments/assets/3b5bbce8-0a60-4318-85a2-a31bcc384e6f"/>
       </td>
      </tr>
     </tbody>
