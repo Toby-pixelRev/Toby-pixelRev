@@ -1,5 +1,5 @@
 <h1 align="center">
- <img width="1920" height="191" alt="Welcome_GitHubProfile_Header" src="https://github.com/user-attachments/assets/58de4c6b-8125-4371-8f38-5404bd05a768" />
+ <img width="1920" height="215" alt="1" src="https://github.com/user-attachments/assets/13d51ee1-4fa5-47d2-9171-3c9b77da9a0d" />
 </h1>
 
 <p align="center">
@@ -13,7 +13,7 @@
 <br>
 
 <h2 align="center">
-  <strong><em>Current Quest Log</em></strong> 
+  <img width="1920" height="218" alt="2" src="https://github.com/user-attachments/assets/1c099a64-d368-46bb-afb6-aee8adfeb186" />
 </h2>
 
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***Quest Type*** |
@@ -23,13 +23,17 @@
 | ***CSCI3060U Project: Digital Distribution Service for Videogames*** | ***This project was developed as an assigned topical project for the CSCI3060U: Software Quality Assurance course during the 2026 Fall Semester at Ontario Tech University. It aims to be is a Digital Distribution Service for Videogames (similar to Steam). The system consists of two parts: The Front End, a point of purchase terminal for buying and selling games (written in C++) and The Back End, an overnight batch processor to maintain and update a master games file intended to run each day at 12:00am (written in Python). Both parts will be run as console applications, that is, they are to be invoked from a command line and use text and text file input/output only.*** | <img width="100" height="120" alt="ISO_C++_Logo" src="https://github.com/user-attachments/assets/64c1fd2e-4232-47d3-8b2e-e8437cc86747"/><br>***C++*** <br><br> <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Yannis Munayi***](https://github.com/Yannis-Munayi "Yannis-Munayi") <br><br> [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Jeet Ray***](https://github.com/sylvorg "sylvorg") | ***Academic*** |
 | ***CSCI3230U Project: Screenplay Hottakes (Movie Recommendation & Rating Web Application)*** | ***Our project is a movie discovery and tracking web application powered by the TMDB API. It is intended for users who want an easy way to browse movies, search for specific titles, filter and sort results, view detailed movie information, save movies to a personal list, and record their own ratings or reviews.*** | <img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/><br>***HTML*** <br><br> <img width="100" height="100" alt="javascript-logo" src="https://github.com/user-attachments/assets/4eef4127-5c79-48b8-b40e-f69badb7d4ce"/><br>***JavaScript*** <br><br> <img width="100" height="100" alt="Official_CSS_Logo" src="https://github.com/user-attachments/assets/da233686-d4ec-4cce-9363-1843bb4bd926"/><br>***CSS*** | [***Mariyam Sohail***](https://github.com/mariyamsohail135 "mariyamsohail135") <br><br> [***David Zajac***](https://github.com/DavidZajac123 "DanielZajac123") <br><br> [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Swhaib Sudaad***](https://github.com/SwhaibS "SwhaibS") <br><br> [***Krisha Kandoi***](https://github.com/Krisha30 "Krisha30") | ***Academic*** |
 
+<br><br>
+
 <h2 align="center">
- <strong><em>Table of Contents</em></strong> 
+  <img width="1920" height="207" alt="3" src="https://github.com/user-attachments/assets/3ccf3bee-a5a3-4473-ba7a-b6019c71b162" />
 </h2>
+
+
 
 - [***Quick Biography!***](#quick-biography)
 - [***Fun Facts About Myself!***](#fun-facts-about-myself)
-- [***My Current In-Game Coding Skill Stats***](#my-developer-skill-tree)
+- [***My Developer Skill Tree***](#my-developer-skill-tree)
 - [***Featured Projects***](#featured-projects)
 - [***Complete Project Archive***](#complete-project-archive)
   - [***Personal Projects***](#personal-projects)
@@ -37,24 +41,30 @@
   - [***Academic Projects (High School)***](#academic-projects-high-school)
 - [***Let's Connect!***](#lets-connect)
 
+<br><br>
+
 <h2 id="quick-biography" align="center">
-  <strong><em>Quick Biography!</em></strong> 
+  <img width="1920" height="209" alt="4" src="https://github.com/user-attachments/assets/0e828482-9bbf-4a16-838e-3fd177db04b9" />
 </h2>
 
 - **I am currently enrolled in the Integrated Mathematics & Computer Science double-major program at Ontario Tech University.**
 - **I have an extensive background in visual arts, with some experience in digital illustration!**
 - **I have been programming since I was 15 years old, with the first programming languages I learned in high school being C# and Python**.
 
+<br><br>
+
 <h2 id="fun-facts-about-myself" align="center">
-  <strong><em>Fun Facts About Myself!</em></strong> 
+  <img width="1920" height="209" alt="5" src="https://github.com/user-attachments/assets/e78895ec-d402-4b23-8f52-1b4027e39314" />
 </h2>
 
 - **I started drawing traditionally since childhood and I started doing digital artwork since I was 15 years old.**
 - **I have a major soft spot for stuffed animals, especially bears and frogs, which are my absolute favourites!**
 - **My favourite music genres varies a lot, but some of my favourites include Melodic Bass, Electronic Rock (aka Rocktronic), RNB, and Jazz**!
 
+<br><br>
+
 <h2 id="my-developer-skill-tree" align="center">
-  <strong><em>My Developer Skill Tree</em></strong> 
+  <img width="1920" height="209" alt="6" src="https://github.com/user-attachments/assets/a0060ba9-f307-4019-b236-cf3220ca7f47" />
 </h2>
 
 <table align="center">
@@ -95,9 +105,10 @@
   </thead>
 </table>
 
+<br><br>
 
 <h2 id="featured-projects" align="center">
-  <strong><em>Featured Projects</em></strong> 
+  <img width="1920" height="207" alt="7" src="https://github.com/user-attachments/assets/9af97a4f-3a62-4f4d-b3c9-35863f5cf557" />
 </h2>
 
 <p align="center">
@@ -111,25 +122,30 @@
 | ***IMCS3020U Project: Investigating Interpretability of BERT for Emotion Classification by Comparing Shapley Additive Explanations (SHAP), Local Interpretable Model-Agnostic Explanations (LIME), and Integrated Gradients*** | ***This project was developed as a chosen topical project for the IMCS3020U: Integrated Project Course II during the 2026 Winter Semester at Ontario Tech University. It aims to compare the methods of explaining the predictions made by BERT so that the process by which they are made is transparent, quantifiable, and trustworthy.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Marian Waffle***](https://github.com/marianwaffle "marianwaffle") <br><br> [***Jin Sutharman***](https://github.com/Jinthushan "Jinthushan") | [***Redirect To & View This Project***](https://github.com/BERTsBagels/IMCS3020U_Project_EmotionClassification_Interpretability/) |
 | ***CSCI2040U Project (2024/2025): CMS*** | ***CMS is a basic catalogue management system that allows authorized users to sign-in as an administrator to add, delete, and edit video game stock stored in it's catalogue. Unauthorized users can only view items in the catalogue, and must login using the administrator username and password to become authorized user. CMS offers a search function to search the catalogue, and the ability to load in inventory from a CSV file.*** | <img width="100" height="100" alt="javascript-logo" src="https://github.com/user-attachments/assets/4eef4127-5c79-48b8-b40e-f69badb7d4ce"/><br>***JavaScript*** <br><br> <img width="100" height="217" alt="Java_programming_language_logo" src="https://github.com/user-attachments/assets/2e2ea840-a6e9-4597-b528-f8b81cd70281"/><br>***Java*** <br><br> <img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/><br>***HTML*** <br><br> <img width="100" height="100" alt="Official_CSS_Logo" src="https://github.com/user-attachments/assets/da233686-d4ec-4cce-9363-1843bb4bd926"/><br>***CSS*** | [***William Wedemire***](https://github.com/TekBot0507 "TekBot0507") <br><br> [***Bryce Gill***](https://github.com/Bryceicle "Bryceicle") <br><br> [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Nathan Aguiar***](https://github.com/buthed010203 "buthed010203") <br><br> [***Jerry Yang***](https://github.com/JerryOT "JerryOT") | [**Redirect To & View This Project**](https://github.com/CircuitCollective/CMS "CSCI2040U (2024/2025) Project Link") |
 
+<br><br>
+
 <h2 id="complete-project-archive" align="center">
-  <strong><em>Complete Project Archive</em></strong> 
+  <img width="1920" height="207" alt="8" src="https://github.com/user-attachments/assets/6abbec50-20d4-4517-a891-429a99ceadd2" />
 </h2>
 
 <p align="center">
   <strong><em>This scroll of ancient magic serves as an extensive archive of all my completed quests over the years. This includes a documented collection of the personal, academic, and research projects I have undertaken throughout my journey as a developer! Feel free to explore and learn about the technical and analytical skills, tools, and experiences I have acquired along the way! Additional projects will be added in the near future as new quests unfold.</em></strong> 
 </p>
 
+<br><br>
+
 <h3 id="personal-projects" align="center">
-  <strong><em>Personal Projects</em></strong> 
+  <img width="1920" height="208" alt="9" src="https://github.com/user-attachments/assets/b66b4077-2293-489d-b923-22ca6de5c364" />
 </h3>
 
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***GitHub Respository Link*** |
 |-------|-------|-------|-------|-------| 
 | ***Music Recommendation System (Audio Attributes Based)*** | ***This personal project involves the creation of a prototype version of a music recommendation system. This system will examine the features of songs (e.g. BPM, Danceability, Acousticness, Liveliness, Instrumentalness, etc.) across various genres of music and recommend similar songs based on these attributes.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [***Redirect To & View This Project***](https://github.com/Toby-pixelRev/Music_Recommendation_System) |
 
+<br><br>
 
 <h3 id="academic--research-projects-post-secondary" align="center">
-  <strong><em>Academic & Research Projects (Post-Secondary)</em></strong> 
+  <img width="1920" height="289" alt="10" src="https://github.com/user-attachments/assets/b40b42b6-eb61-4bbf-b4cd-359a1cbf77af" />
 </h3>
 
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***GitHub Respository Link*** |
@@ -140,9 +156,10 @@
 | ***CSCI2040U Project (2024/2025): CMS*** | ***CMS is a basic catalogue management system that allows authorized users to sign-in as an administrator to add, delete, and edit video game stock stored in it's catalogue. Unauthorized users can only view items in the catalogue, and must login using the administrator username and password to become authorized user. CMS offers a search function to search the catalogue, and the ability to load in inventory from a CSV file.*** | <img width="100" height="100" alt="javascript-logo" src="https://github.com/user-attachments/assets/4eef4127-5c79-48b8-b40e-f69badb7d4ce"/><br>***JavaScript*** <br><br> <img width="100" height="217" alt="Java_programming_language_logo" src="https://github.com/user-attachments/assets/2e2ea840-a6e9-4597-b528-f8b81cd70281"/><br>***Java*** <br><br> <img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/><br>***HTML*** <br><br> <img width="100" height="100" alt="Official_CSS_Logo" src="https://github.com/user-attachments/assets/da233686-d4ec-4cce-9363-1843bb4bd926"/><br>***CSS*** | [***William Wedemire***](https://github.com/TekBot0507 "TekBot0507") <br><br> [***Bryce Gill***](https://github.com/Bryceicle "Bryceicle") <br><br> [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") <br><br> [***Nathan Aguiar***](https://github.com/buthed010203 "buthed010203") <br><br> [***Jerry Yang***](https://github.com/JerryOT "JerryOT") | [**Redirect To & View This Project**](https://github.com/CircuitCollective/CMS "CSCI2040U (2024/2025) Project Link") |
 | ***CSCI2000U Data Analysis Project: Analyzing The Quality Of Water Across Various Californian Counties*** | ***This project was developed as a chosen topical project for the CSCI2000U: Scientific Data Analysis course during the 2024 Fall Semester at Ontario Tech University. Its main purpose is to thoroughly provide a comprehensive analysis about the quality of water in various counties in the US state of California.*** | <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/><br>***Python*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [**Redirect To & View This Project**](https://github.com/Toby-pixelRev/CSCI2000U_DataAnalysis_Project_Analyzing_Water_Quality "CSCI2040U (2025/2026) Project Link") |
 
+<br><br>
 
 <h3 id="academic-projects-high-school" align="center">
-  <strong><em>Academic Projects (High School)</em></strong> 
+  <img width="1920" height="210" alt="11" src="https://github.com/user-attachments/assets/cb75875c-b08b-4822-8763-c72a9d7e7ade" />
 </h3>
 
 | ***Project Title*** | ***Project Description*** | ***Language(s)*** | ***Developer(s)/Contributor(s)*** | ***GitHub Respository Link*** |
@@ -155,9 +172,10 @@
 | ***ICS4U1-01: Connect 4 Legend of Zelda Game*** | ***This project was developed as an assigned topical project for the ICS4U1: Computer Science course. It is designed as a fun Connect 4 game with a Legend of Zelda theme.*** | <img width="100" height="100" alt="C_Sharp_Logo_2023" src="https://github.com/user-attachments/assets/73f28337-e0dc-4379-9376-d8f0e78f0384"/><br>***C#*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [**Redirect To & View This Project**]() |
 | ***ICS4U1-01: TicTacToe Super Mario Odyssey Game*** | ***This project was developed as an assigned topical project for the ICS4U1: Computer Science course. It is designed as a fun TicTacToe game with a Super Mario Odyssey theme.*** | <img width="100" height="100" alt="C_Sharp_Logo_2023" src="https://github.com/user-attachments/assets/73f28337-e0dc-4379-9376-d8f0e78f0384"/><br>***C#*** | [***Tobenna Nnaobi***](https://github.com/Toby-pixelRev "Toby-pixelRev") | [**Redirect To & View This Project**]() |
 
+<br><br>
 
 <h2 id="lets-connect" align="center">
-  <strong><em>Let's Connect!</em></strong> 
+  <img width="1920" height="208" alt="12" src="https://github.com/user-attachments/assets/ae537ee8-4d93-49ba-98be-bdc3cdcb04bf" />
 </h2>
 
 <p align="center">
