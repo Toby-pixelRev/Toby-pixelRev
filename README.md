@@ -75,7 +75,7 @@
     </tr>
     <tbody>
      <tr>
-      <td><strong><em>Seasoned Spellcaster (Intermediate)</em></strong></td>
+      <td> <strong><em> ✧₊⁺🕯⋆ Seasoned Spellcaster (Intermediate) ✧₊⁺🕯⋆</em></strong> </td>
       <td>
        <img width="100" height="100" alt="Python-logo" src="https://github.com/user-attachments/assets/f3431bcf-3ddf-4e98-bb2a-171a1b433137"/>
        <img width="100" height="100" alt="HTML5_logo_and_wordmark" src="https://github.com/user-attachments/assets/e69f0442-b70f-4afd-85da-7e3695a6de51"/>
@@ -84,7 +84,7 @@
       </td>
      </tr>
      <tr>
-      <td><strong><em>Arcane Familiarity (Beginner)</em></strong></td>
+      <td><strong><em> ✧₊⁺🕯⋆ Arcane Familiarity (Beginner) ✧₊⁺🕯⋆</em></strong></td>
       <td>
        <img width="160" height="100" alt="TeX_logo" src="https://github.com/user-attachments/assets/a7d3baef-b1b2-42fc-b224-dc923930d001"/>
        <img width="200" height="154" alt="500px-Node js_logo svg" src="https://github.com/user-attachments/assets/909a293d-93bf-41b0-9c9c-8c0c99bc75c8"/>
@@ -93,7 +93,7 @@
       </td>
      </tr>
      <tr>
-      <td><strong><em>Wizard-In Training (Returning/Relearning)</em></strong></td>
+      <td><strong><em>✧₊⁺🕯⋆ Wizard-In Training (Returning/Relearning) ✧₊⁺🕯⋆</em></strong></td>
       <td>
        <img width="100" height="100" alt="C_Sharp_Logo_2023" src="https://github.com/user-attachments/assets/73f28337-e0dc-4379-9376-d8f0e78f0384"/>
        <img width="100" height="120" alt="ISO_C++_Logo" src="https://github.com/user-attachments/assets/64c1fd2e-4232-47d3-8b2e-e8437cc86747"/>
